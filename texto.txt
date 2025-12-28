@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>bebelle & nandinha — nossa história</title>
+
+  <style>
+    :root{
+      --bg1:#120a24;
+      --bg2:#0b2a1a;
+      --card:#1c1136cc;
+      --card2:#0f2b1fcc;
+      --purple:#a855f7;
+      --green:#22c55e;
+      --text:#f5f3ff;
+      --muted:#c4b5fd;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--text);
+      background:linear-gradient(135deg,var(--bg1),var(--bg2));
+    }
+
+    header{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:2.3rem;
+      margin:0;
+      color:var(--purple);
+    }
+
+    header p{
+      margin-top:14px;
+      color:var(--muted);
+      font-size:1.05rem;
+    }
+
+    section{
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    .card{
+      background:linear-gradient(180deg,var(--card),var(--card2));
+      border-radius:22px;
+      padding:26px;
+      margin-bottom:32px;
+      box-shadow:0 20px 40px rgba(0,0,0,.35);
+    }
+
+    h2{
+      color:var(--green);
+      margin-top:0;
+    }
+
+    p{
+      line-height:1.75;
+      color:#e9e7ff;
+      font-size:1.02rem;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:18px;
+      margin-top:22px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:18px;
+      object-fit:cover;
+      box-shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+
+    .music{
+      text-align:center;
+      margin-top:20px;
+    }
+
+    .music a{
+      display:inline-block;
+      padding:14px 26px;
+      border-radius:999px;
+      background:linear-gradient(135deg,var(--purple),var(--green));
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      margin-top:10px;
+    }
+
+    .contador{
+      text-align:center;
+      font-size:1.4rem;
+      margin-top:10px;
+      color:#fdf4ff;
+    }
+
+    footer{
+      text-align:center;
+      padding:40px 20px;
+      color:#c7c3ff;
+      font-size:.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>bebelle & nandinha 💜💚</h1>
+  <p>um amor que começou simples, mas nunca foi pequeno</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>capítulo 1 — a escola</h2>
+    <p>
+      entre corredores, conversas despretensiosas e dias comuns, duas histórias
+      começaram a se cruzar. sem pressa, sem rótulos, só presença.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>capítulo 2 — porto seguro</h2>
+    <p>
+      foi na viagem de formatura que tudo ganhou outro sentido. porto seguro
+      virou cenário de risadas longas, olhares diferentes e da certeza silenciosa
+      de que algo estava nascendo.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>capítulo 3 — 28/09</h2>
+    <p>
+      o primeiro beijo. simples, verdadeiro e definitivo. naquele momento,
+      o mundo pareceu caber inteiro em dois corações.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>capítulo 4 — 15/01</h2>
+    <p>
+      o dia em que virou nós. quando o amor deixou de ser possibilidade
+      e virou escolha diária, cuidado e parceria.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>juntas há 💜💚</h2>
+    <div class="contador" id="contador"></div>
+  </div>
+
+  <div class="card">
+    <h2>nossas memórias 📸</h2>
+    <div class="gallery">
+      <img src="0A3FC746-F61F-439E-A65A-514A9DE769EE.jpeg" alt="bebelle e nandinha">
+      <img src="2607CDEA-4365-4BA2-878C-44C7E3336F8B.jpeg" alt="bebelle e nandinha">
+      <img src="A26D8DBD-2A21-4148-AE93-2772E0605D94.jpeg" alt="bebelle e nandinha">
+      <img src="B0D61AA4-D651-456D-8163-7ED5ED5E6F4F.jpeg" alt="bebelle e nandinha">
+      <img src="CA783135-CB7A-4523-ABA0-A05014782B7F.jpeg" alt="bebelle e nandinha">
+      <img src="CE16D8C7-2A36-4764-B694-5E05B41B32EE.jpeg" alt="bebelle e nandinha">
+      <img src="D0650CC1-41C7-44C0-BF20-FECCCD617485.jpeg" alt="bebelle e nandinha">
+      <img src="E0A4E68A-2381-418C-A1BC-FEE442B1A767.jpeg" alt="bebelle e nandinha">
+      <img src="F779550B-E61A-4EC7-9B7F-3C1843457737.jpeg" alt="bebelle e nandinha">
+    </div>
+  </div>
+
+  <div class="card music">
+    <p>nossa música</p>
+    <a href="https://open.spotify.com/track/3YfS47QufnLDFA71FUsgCM" target="_blank">
+      tocar iris 💜
+    </a>
+  </div>
+
+</section>
+
+<footer>
+  feito com amor, só pra você.
+</footer>
+
+<script>
+  /* ajuste o ano se necessário (2024 ou 2025) */
+  const inicio = new Date("2025-01-15T00:00:00");
+
+  function atualizarContador(){
+    const agora = new Date();
+    let diff = agora - inicio;
+
+    const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+    diff %= (1000 * 60 * 60 * 24);
+    const horas = Math.floor(diff / (1000 * 60 * 60));
+    diff %= (1000 * 60 * 60);
+    const minutos = Math.floor(diff / (1000 * 60));
+    diff %= (1000 * 60);
+    const segundos = Math.floor(diff / 1000);
+
+    document.getElementById("contador").innerHTML =
+      `${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos`;
+  }
+
+  setInterval(atualizarContador, 1000);
+  atualizarContador();
+</script>
+
+</body>
+</html>
